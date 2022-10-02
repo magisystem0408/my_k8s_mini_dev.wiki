@@ -9,7 +9,7 @@ DataDog Agentはデフォルトでは利用可能な全てのコンテナを自�
 - DD_CONTAINER_EXCLUDE_METRICS
 - DD_CONTAINER_EXCLUDE_LOGS
 
-上記の`Envs`に対して、`Key-Value`ペアで指定する。
+上記の`Envs`に対して、`Key-Value`ペアで指定する。(datadog.envに指定する)
 - name:
 - image:
 - kube_namespace:
