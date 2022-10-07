@@ -10,5 +10,6 @@
 `helm list`
 ### インストールされたチャートからYAMLを取得
 `helm get manifests nginx`
+
 `helm get values nginx`
 
