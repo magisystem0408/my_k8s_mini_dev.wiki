@@ -1,3 +1,6 @@
+## カスタムチャート作成
+`helm create <CHART NAME>`
+
 ## アップグレード
 `helm upgrade nginx bitnami/nginx --dry-run`
 
