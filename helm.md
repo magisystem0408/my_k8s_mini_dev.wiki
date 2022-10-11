@@ -1,6 +1,7 @@
 ## カスタムチャート作成
 `helm create <CHART NAME>`
 
+## カスタムチャートインストール
 `helm install <CHART NAME> ./path`
 
 ## アップグレード
