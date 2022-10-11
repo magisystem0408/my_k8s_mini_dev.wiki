@@ -1,4 +1,5 @@
 ## nginx-ingress-controller
 
-組み合わせ
+Serviceの組み合わせ
+
 https://blog.recruit.co.jp/rmp/infrastructure/post-19310/
