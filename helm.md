@@ -2,7 +2,7 @@
 `helm create <CHART NAME>`
 
 ## カスタムチャートインストール
-`helm install <CHART NAME> ./path`
+`helm install <CHART NAME> ./path` --namespace <NAME SPACE>
 
 ## アップグレード
 `helm upgrade nginx bitnami/nginx --dry-run`
