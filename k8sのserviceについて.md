@@ -1,3 +1,8 @@
+## 自己証明書を作成して証明書をACMにUploadする
+
+https://aws.amazon.com/jp/premiumsupport/knowledge-center/eks-kubernetes-dashboard-custom-path/
+
+
 ## application load balancerを使用したやり方
 
 https://lab.mo-t.com/blog/k8s-update-load-balancer
