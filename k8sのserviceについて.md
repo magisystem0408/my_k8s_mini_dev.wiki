@@ -18,3 +18,12 @@ https://blog.recruit.co.jp/rmp/infrastructure/post-19310/
 わかりやすいアーキテクチャ
 
 https://docs.aws.amazon.com/ja_jp/prescriptive-guidance/latest/patterns/configure-mutual-tls-authentication-for-applications-running-on-amazon-eks.html
+
+
+
+## istioのルーティングについての流れ
+1. ingressgateway
+2. gateway
+3. virtual service
+4. destination role
+5. service
