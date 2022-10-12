@@ -1,3 +1,8 @@
+## application load balancerを使用したやり方
+
+https://lab.mo-t.com/blog/k8s-update-load-balancer
+
+
 ## nginx-ingress-controller
 
 Serviceの組み合わせ
