@@ -1,0 +1,4 @@
+## chown
+- read +4
+- write +2
+- execute +1
