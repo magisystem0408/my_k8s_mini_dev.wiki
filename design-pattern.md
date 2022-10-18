@@ -1,3 +1,5 @@
+https://nishi2.info/pydp/
+
 ## シングルトン
 https://qiita.com/KWS_0901/items/4433aa90b4b8a0d7b20e
 - 自身の型のインスタンスが`private`なクラス変数として定義されている
