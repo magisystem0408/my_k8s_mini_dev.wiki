@@ -1,5 +1,5 @@
 ## シングルトン
-`
+`java
 public class Singleton {
 
     //①
