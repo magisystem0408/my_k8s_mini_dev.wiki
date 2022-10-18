@@ -1,7 +1,6 @@
 ## シングルトン
-```
+```java
 public class Singleton {
-
     //①
     private static Singleton singleton = new Singleton();
     //②
