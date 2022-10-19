@@ -12,7 +12,7 @@ SSRなのに特定の範囲毎にHTMLの変更が行われる
 #### Selective Hydration
 Hydrationとは、サーバー側で生成されたHTMLにJSの各ロジックを接続していくこと
 
-以下の流れをsuspence単位切り分けることができる
+以下の流れをsuspence単位切り分け、複数並行で進めることができる
 
 Step01：SSRでHTMLをDL
 
