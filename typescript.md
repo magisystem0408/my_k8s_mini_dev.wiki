@@ -1,3 +1,5 @@
+> interfaceとtypeの違い
+http://www.code-magagine.com/?p=14309
 
 ## Recordの応用例
 > http://www.code-magagine.com/?p=13299
