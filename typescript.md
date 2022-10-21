@@ -1,3 +1,7 @@
+
+## Recordの応用例
+> http://www.code-magagine.com/?p=13299
+
 ## `as const`でreadonlyにできる。
 
 > https://typescriptbook.jp/reference/values-types-variables/const-assertion
