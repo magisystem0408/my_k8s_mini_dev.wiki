@@ -1,4 +1,5 @@
 ## interfaceとtypeの違い
+interfaceは知らない間に拡張されていることがある。
 > http://www.code-magagine.com/?p=14309
 
 ## Recordの応用例
