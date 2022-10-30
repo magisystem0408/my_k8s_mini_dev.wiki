@@ -5,7 +5,11 @@ https://aws.amazon.com/jp/premiumsupport/knowledge-center/eks-kubernetes-dashboa
 
 ## application load balancerを使用したやり方
 
+K8s上にaws-application-loabalancer-controller(namespace:kube-system)が作成されると、aws-application-loabalancer-controllerは、kube-apiを介して、Ingressリソースのイベント監視を行う。Ingressが作成されると、それを検知して、ALBを作成してくれる。Ingressが削除されると、ALBも削除される。
+
 https://lab.mo-t.com/blog/k8s-update-load-balancer
+
+<img width="733" alt="スクリーンショット 2022-10-30 13 09 32" src="https://user-images.githubusercontent.com/61937077/198862542-cf53f0ab-3d7d-4a18-bef5-88cce28095fd.png">
 
 
 ## nginx-ingress-controller
