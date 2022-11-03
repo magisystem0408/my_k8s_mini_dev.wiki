@@ -11,3 +11,13 @@
 ## --dry-runをするときはclientをつける。
 
 `k run nginx --image=nginx --dry-run=client -o yaml`
+
+
+## pending状態がずっと続いている時は、schedulerがしっかり動いていない可能性が含まれる。
+nodeフィールドが`none`になってる時、schedulerをよく見る必要がある。
+
+→`-n kube-system`を見に行く必要がある。
+`k get pod -n kube-system`
+
+
+
