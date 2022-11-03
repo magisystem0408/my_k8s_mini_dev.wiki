@@ -20,4 +20,10 @@ nodeフィールドが`none`になってる時、schedulerをよく見る必要�
 `k get pod -n kube-system`
 
 
+## taint/Tolerationについて
+taint→PodをNodeへスケジューリングさせない機能。
+`taint→node`に設定`tolerations→pod`でtaintとtolerationsの条件がマッチした時に、スケジューリングされるようになる。
+
+
+
 
