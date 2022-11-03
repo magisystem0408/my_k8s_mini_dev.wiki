@@ -16,8 +16,6 @@
 ## pending状態がずっと続いている時は、schedulerがしっかり動いていない可能性が含まれる。
 nodeフィールドが`none`になってる時、schedulerをよく見る必要がある。
 
-https://qiita.com/Esfahan/items/843845bdbfefd8ea46d2
-
 →`-n kube-system`を見に行く必要がある。
 `k get pod -n kube-system`
 
