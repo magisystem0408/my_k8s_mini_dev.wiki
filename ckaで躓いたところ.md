@@ -27,5 +27,5 @@ taint→PodをNodeへスケジューリングさせない機能。
 `taint→node`に設定`tolerations→pod`でtaintとtolerationsの条件がマッチした時に、スケジューリングされるようになる。
 
 
-
+https://qiita.com/Esfahan/items/843845bdbfefd8ea46d2
 
