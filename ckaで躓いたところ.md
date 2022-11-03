@@ -24,6 +24,7 @@ nodeフィールドが`none`になってる時、schedulerをよく見る必要�
 taint→PodをNodeへスケジューリングさせない機能。
 `taint→node`に設定`tolerations→pod`でtaintとtolerationsの条件がマッチした時に、スケジューリングされるようになる。
 
-
 https://qiita.com/Esfahan/items/843845bdbfefd8ea46d2
 
+## yamlを書き換えたら、replaceコマンドが有効である。
+`k replace --force -f nginx.yaml`
