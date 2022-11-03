@@ -5,4 +5,4 @@
 
 ## clusterで動いてるpodsのjsonpathを取得する方法
 
-`k get pods -o jsonpath={.items[*]}`
+`k get pods -o jsonpath='{.items[*]}'`
