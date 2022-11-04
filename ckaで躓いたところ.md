@@ -28,3 +28,7 @@ https://qiita.com/Esfahan/items/843845bdbfefd8ea46d2
 
 ## yamlを書き換えたら、replaceコマンドが有効である。
 `k replace --force -f nginx.yaml`
+
+
+## `wc`コマンドについて
+- `-l`：
