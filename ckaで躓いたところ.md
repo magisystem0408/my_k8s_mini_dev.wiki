@@ -37,3 +37,10 @@ pod側で、どっちのnodeに振り分けられるかについては、taint�
 - `-l`：入力ファイルの文字数を標準出力に出力します。
 
 http://itdoc.hitachi.co.jp/manuals/3021/3021313320/JPAS0343.HTM
+
+
+## update戦略について
+- imageをupdateする時
+`k set image deploy/<DEPLOYMENT> nginx=nginx:1.3.1`
+- rollbackさせるとき
+`k rollout undo deploy/<DEPOLYMENT>`
