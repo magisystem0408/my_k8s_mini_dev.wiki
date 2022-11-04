@@ -45,6 +45,11 @@ http://itdoc.hitachi.co.jp/manuals/3021/3021313320/JPAS0343.HTM
 - rollbackさせるとき
 `k rollout undo deploy/<DEPOLYMENT>`
 
-
 - recreateとrollingupdateの違い
+
+Recreate：古いレプリカセットを全部消して作り直す。
+RollingUpdate：一つづつ置き換えていく。
+
+
+
 
