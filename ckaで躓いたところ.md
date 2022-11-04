@@ -29,6 +29,8 @@ https://qiita.com/Esfahan/items/843845bdbfefd8ea46d2
 ## yamlを書き換えたら、replaceコマンドが有効である。
 `k replace --force -f nginx.yaml`
 
+## headerを出さない。
+`k get pod --no-headers`
 
 ## `wc`コマンドについて
 - `-l`：入力ファイルの文字数を標準出力に出力します。
