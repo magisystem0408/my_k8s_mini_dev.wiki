@@ -44,3 +44,7 @@ http://itdoc.hitachi.co.jp/manuals/3021/3021313320/JPAS0343.HTM
 `k set image deploy/<DEPLOYMENT> nginx=nginx:1.3.1`
 - rollbackさせるとき
 `k rollout undo deploy/<DEPOLYMENT>`
+
+
+- recreateとrollingupdateの違い
+
