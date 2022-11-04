@@ -31,4 +31,6 @@ https://qiita.com/Esfahan/items/843845bdbfefd8ea46d2
 
 
 ## `wc`コマンドについて
-- `-l`：
+- `-l`：入力ファイルの文字数を標準出力に出力します。
+
+http://itdoc.hitachi.co.jp/manuals/3021/3021313320/JPAS0343.HTM
