@@ -31,6 +31,9 @@ taintを作成するとき、
 `k taint node <NODE-NAME> <key>=<value>:<EFFECT>`
 <EFFECT>には、NoScheduleなどが入る。
 
+また、taintを外したいとき、末尾にマイナスをつけてあげると、削除される。
+`k taint node <NODE-NAME> <ここにtaintの内容>-`
+
 ## yamlを書き換えたら、replaceコマンドが有効である。
 `k replace --force -f nginx.yaml`
 
@@ -53,8 +56,6 @@ http://itdoc.hitachi.co.jp/manuals/3021/3021313320/JPAS0343.HTM
 
 Recreate：古いレプリカセットを全部消して作り直す。
 RollingUpdate：一つづつ置き換えていく。
-
-
 
 
 
