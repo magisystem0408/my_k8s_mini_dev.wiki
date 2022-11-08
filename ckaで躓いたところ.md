@@ -27,6 +27,10 @@ https://qiita.com/Esfahan/items/843845bdbfefd8ea46d2
 
 pod側で、どっちのnodeに振り分けられるかについては、taintについて着目する必要がある。
 
+taintを作成するとき、
+`k taint node <NODE-NAME> <key>=<value>:<EFFECT>`
+<EFFECT>には、NoScheduleなどが入る。
+
 ## yamlを書き換えたら、replaceコマンドが有効である。
 `k replace --force -f nginx.yaml`
 
