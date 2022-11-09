@@ -9,7 +9,7 @@ build-in controllerはbuilt-in、deploy、rs、nsなどを管理している。
 `POST apis/apps/v1/namespace/default/deployments`
 その後、api-serverは、`etcd`に作成されたinstanceが格納される。
 
-で、deploymentcontrollerはapi-serverの変更検知を監視している。
+で、`deploymentcontroller`は`api-server`の変更検知を監視している。
 
 
 
