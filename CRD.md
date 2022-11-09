@@ -16,6 +16,7 @@ build-in controllerはbuilt-in、deploy、rs、nsなどを管理している。
 ## kubernetes Operator
 1. custom Resource
 2. custom controller
+
 を自分で作成してすることで、kubernetesのコアコンセプトに沿って、カスタムロジックを加えられる。
 
 運用知識を埋め込んだソフトウェア
