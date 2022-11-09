@@ -1,3 +1,6 @@
+## built in controllerについて
+build-in controllerはbuilt-in、deploy、rs、nsなどを管理している。
+
 ## kubernetes Operator
 運用知識を埋め込んだソフトウェア
 コントローラー+CRDのセット
