@@ -4,6 +4,12 @@ build-in controllerはbuilt-in、deploy、rs、nsなどを管理している。
 実際には、yamlをapi-serverに送り、そこからリソースを管理する、`controller-manager`に送る。
 例えば、deploymentをapplyした時に、API-serverに送られ、そこから、`controller-manager`の、`deployment-controller`で管理される。
 
+## deploymentをapplyした時の挙動について
+`k create deploy test --image=ngnix --replicas=1`をapplyした時、RESTで以下の様にapi-serverの方に変換されて、送られる。
+`POST apis/apps/v1/namespace/default/deployments`
+その後、api-serverは、`etcd`に作成されたinstanceが格納される。
+
+
 
 ## kubernetes Operator
 運用知識を埋め込んだソフトウェア
