@@ -3,6 +3,6 @@
 コントローラー+CRDのセット
 
 ## kunernetes Controller
-- リソースの管理を制御ループを用いて行う、k8sのコンポーネンt
+- リソースの管理を制御ループを用いて行う、k8sのcomponent
 - 実装コンポーネント
 - 全てのcontrollerはOperatorであるとは限らない
