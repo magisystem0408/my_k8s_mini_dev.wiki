@@ -4,8 +4,12 @@
     kube-controller-managerはリソースの登録、操作
     kube-api-serverはリソースの管理
     kubeadmはclusterを作成してくれる。
-    nodeを停止させるときに、前準備として、動作しているPodを別のNodeへ退避させるコマンドはk drain
 
+## nodeを停止させるときに、前準備として、動作しているPodを別のNodeへ退避させるコマンドはk drain
+
+### 基本、コンテナの実行ユーザーは、一般ユーザーで実行する方法は2つある。
+- Dockerfile内でUSERで指定する。
+- k8s-manifestsで、spec.containers.securityContext.runAsUserとspec.containers.securityContext.runAsNonRootで指定する
 
 
 ## podを作成するときはrunコマンドimageにイコールをつける。
