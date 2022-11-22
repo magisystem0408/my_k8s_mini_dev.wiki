@@ -72,4 +72,10 @@ Recreate：古いレプリカセットを全部消して作り直す。
 RollingUpdate：一つづつ置き換えていく。
 
 
+## kubeconfigについて
+- clusterの情報
+- contextsの情報
+- userの情報
+
+
 
